@@ -319,22 +319,22 @@ export default function Home() {
       <section id="teachers" className="py-20 bg-[#f8fafc]">
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-8 text-center">Партнёры</h2>
-          <div className="flex overflow-x-auto pb-8 gap-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4">
+          <div className="flex items-center justify-center overflow-x-auto pb-8 gap-6 snap-x snap-mandatory scrollbar-hide -mx-4 px-4">
             
             
-                <div className="w-70 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
+                <div className="w-50 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
                   <img src="/images/kvantorium.png" alt="Кванториум" className="w-full" />
                   <p className="text-xl font-semibold">Кванториум</p>
                 </div>
-                <div className="w-70 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
+                <div className="w-50 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
                   <img src="/images/lgtu.png" alt="ЛГТУ" className="w-full" />
                   <p className="text-xl font-semibold">Липецкий государственный технический университет</p>
                 </div>
-                <div className="w-70 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
+                <div className="w-50 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
                   <img src="/images/iro.png" alt="ИРО" className="w-full" />
                   <p className="text-xl font-semibold">Институт развития образования</p>
                 </div>
-                <div className="w-70 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
+                <div className="w-50 snap-center rounded-xl p-6 flex flex-col items-center justify-center text-center gap-4">
                   <img src="/images/mai.png" alt="МАИ" className="w-full" />
                   <p className="text-xl font-semibold">Московский авиационный институт</p>
                 </div>
